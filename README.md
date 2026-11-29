@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3d1f,50:1b6b3a,100:2ecc71&height=220&section=header&text=Hi,%20I'm%20Reham%20Essa%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Senior%20Data%20Analyst%20%C2%B7%20BI%20Developer%20%C2%B7%20Fabric%20Data%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hi, I'm Reham Essa — Senior Data Analyst, BI Developer, Fabric Data Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3d1f,50:1b6b3a,100:2ecc71&height=220&section=header&text=Hi,%20I'm%20Reham%20Essa%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%C2%B7%20BI%20Developer%20%C2%B7%20Analytics%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hi, I'm Reham Essa — Data Engineer, BI Developer, Analytics Engineer"/>
 
 <sub>I build the data behind the numbers teams trust — from the pipeline to the dashboard.</sub>
 
@@ -15,13 +15,38 @@
 
 ## 🧑‍💻 About Me
 
-Senior Data Analyst at **Raya CX** with 3+ years in BI. I lead the data work for a major client account: performance dashboards for the support operation, the data models behind them, and who gets to see what.
+Data Engineer and BI Developer based in Cairo, with 3+ years in data and analytics. At **Raya CX** I lead the data work for a major client account: performance dashboards for the support operation, the data models behind them, and who gets to see what.
 
-I started on the reporting layer and kept moving down the stack, because most wrong numbers start well before the dashboard. Today I work end to end: ingesting data from APIs, orchestrating pipelines, testing data quality, modeling it, and building the Power BI layer on top.
+I started on the reporting layer and kept moving down the stack, because most wrong numbers start well before the dashboard. Today I work end to end: ingesting data from APIs, orchestrating pipelines, transforming and testing it with dbt, modeling it, and building the Power BI layer on top.
 
-**Microsoft Certified** in Power BI (PL-300) and Fabric Data Engineering (DP-700).
+**Microsoft Certified** in Fabric Data Engineering (DP-700) and Power BI (PL-300). Top performer twice in 2026.
 
+<br/>
 
+## 🚀 Featured Projects
+
+### 🏠 Airbnb Analytics Pipeline — Snowflake & dbt
+`Snowflake` `dbt` `Dagster` `DuckDB` `GitHub Actions` `Power BI`
+
+Raw Airbnb data loaded into Snowflake and modeled with dbt through staging, core and mart layers, using incremental and microbatch models, SCD Type 2 snapshots and Python models. The same code also runs locally on DuckDB. Orchestrated with Dagster, with Slim CI on every pull request.
+
+> **Quality bar:** 130+ automated tests (unit tests, dbt_expectations), and the project passes `dbt_project_evaluator` with **0 warnings** and **100%** documentation and test coverage. A Pipeline Health page in Power BI is built from dbt run results.
+
+### 📺 [YouTube Channel Analytics Platform](https://github.com/rehamessa/youtube-etl-pipeline)
+`Python` `Airflow` `Docker` `PostgreSQL` `Soda` `GitHub Actions` `Power BI`
+
+An automated pipeline that pulls daily video and engagement data from the YouTube Data API into a PostgreSQL warehouse, orchestrated by 4 Airflow DAGs in Docker. Points at any channel by changing one config variable, with Soda checks and CI/CD keeping the daily numbers honest.
+
+> **Finding:** total views grew **14%**, while views *per video* fell **26%** as upload frequency rose. More content was not more reach. Across 283M+ views, 20+ minute videos drew **2×** the views, and Arabic title topics were clustered with TF-IDF + KMeans to compare reach by subject.
+
+### 🛒 Retail Sales & Customer Analytics
+`SQL Server` `T-SQL` `Power BI` `DAX`
+
+A Medallion architecture in SQL Server over 18 months of data from 40 branches. 11 logged data quality issues were fixed in T-SQL clean views so every figure reconciles to source. Star schema, RFM segmentation, cohort retention, like-for-like growth, and promotion uplift against a 28-day baseline, with region-level RLS in Power BI.
+
+> **Finding:** the headline growth of **+11.5%** was only **+5.9%** in comparable stores. New branches were flattering the total. **12%** of customers drive **28%** of sales.
+
+<br/>
 
 ## 🧠 How I Work
 
@@ -37,6 +62,23 @@ I started on the reporting layer and kept moving down the stack, because most wr
 
 ## 🛠️ Tech Stack
 
+**Data Engineering**
+
+![dbt](https://img.shields.io/badge/DBT-0b5345?style=for-the-badge&logo=dbt&logoColor=white)
+![Snowflake](https://img.shields.io/badge/SNOWFLAKE-145a32?style=for-the-badge&logo=snowflake&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/MICROSOFT%20FABRIC-1e8449?style=for-the-badge)
+![Apache Airflow](https://img.shields.io/badge/APACHE%20AIRFLOW-196f3d?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Dagster](https://img.shields.io/badge/DAGSTER-0e6251?style=for-the-badge)
+![Docker](https://img.shields.io/badge/DOCKER-117864?style=for-the-badge&logo=docker&logoColor=white)
+![SSIS](https://img.shields.io/badge/SSIS-0b5345?style=for-the-badge)
+
+**Data Quality & DevOps**
+
+![dbt tests](https://img.shields.io/badge/DBT%20TESTS-145a32?style=for-the-badge)
+![Soda](https://img.shields.io/badge/SODA%20DATA%20QUALITY-1e8449?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GITHUB%20ACTIONS-196f3d?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-0e6251?style=for-the-badge&logo=git&logoColor=white)
+
 **BI & Analytics**
 
 ![Power BI](https://img.shields.io/badge/POWER%20BI-2ecc71?style=for-the-badge)
@@ -45,21 +87,18 @@ I started on the reporting layer and kept moving down the stack, because most wr
 ![Excel](https://img.shields.io/badge/EXCEL%20%2F%20VBA-196f3d?style=for-the-badge)
 ![SSRS](https://img.shields.io/badge/SSRS-0e6251?style=for-the-badge)
 
-**Data Engineering**
-
-![Microsoft Fabric](https://img.shields.io/badge/MICROSOFT%20FABRIC-0b5345?style=for-the-badge)
-![Apache Airflow](https://img.shields.io/badge/APACHE%20AIRFLOW-145a32?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-1e8449?style=for-the-badge&logo=docker&logoColor=white)
-![SSIS](https://img.shields.io/badge/SSIS-196f3d?style=for-the-badge)
-![Soda](https://img.shields.io/badge/SODA%20DATA%20QUALITY-117864?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GITHUB%20ACTIONS-0e6251?style=for-the-badge&logo=githubactions&logoColor=white)
-
 **Databases & Languages**
 
 ![SQL Server](https://img.shields.io/badge/SQL%20SERVER-0e6251?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-117864?style=for-the-badge&logo=postgresql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DUCKDB-145a32?style=for-the-badge&logo=duckdb&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-1e8449?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-196f3d?style=for-the-badge&logo=git&logoColor=white)
+
+<br/>
+
+## 🌱 Currently Learning
+
+Database internals and query optimization (indexes, execution plans, statistics) · PySpark & Databricks
 
 <br/>
 
