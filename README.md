@@ -23,31 +23,6 @@ I started on the reporting layer and kept moving down the stack, because most wr
 
 <br/>
 
-## 🚀 Featured Projects
-
-### 🏠 Airbnb Analytics Pipeline — Snowflake & dbt
-`Snowflake` `dbt` `Dagster` `DuckDB` `GitHub Actions` `Power BI`
-
-Raw Airbnb data loaded into Snowflake and modeled with dbt through staging, core and mart layers, using incremental and microbatch models, SCD Type 2 snapshots and Python models. The same code also runs locally on DuckDB. Orchestrated with Dagster, with Slim CI on every pull request.
-
-> **Quality bar:** 130+ automated tests (unit tests, dbt_expectations), and the project passes `dbt_project_evaluator` with **0 warnings** and **100%** documentation and test coverage. A Pipeline Health page in Power BI is built from dbt run results.
-
-### 📺 [YouTube Channel Analytics Platform](https://github.com/rehamessa/youtube-etl-pipeline)
-`Python` `Airflow` `Docker` `PostgreSQL` `Soda` `GitHub Actions` `Power BI`
-
-An automated pipeline that pulls daily video and engagement data from the YouTube Data API into a PostgreSQL warehouse, orchestrated by 4 Airflow DAGs in Docker. Points at any channel by changing one config variable, with Soda checks and CI/CD keeping the daily numbers honest.
-
-> **Finding:** total views grew **14%**, while views *per video* fell **26%** as upload frequency rose. More content was not more reach. Across 283M+ views, 20+ minute videos drew **2×** the views, and Arabic title topics were clustered with TF-IDF + KMeans to compare reach by subject.
-
-### 🛒 Retail Sales & Customer Analytics
-`SQL Server` `T-SQL` `Power BI` `DAX`
-
-A Medallion architecture in SQL Server over 18 months of data from 40 branches. 11 logged data quality issues were fixed in T-SQL clean views so every figure reconciles to source. Star schema, RFM segmentation, cohort retention, like-for-like growth, and promotion uplift against a 28-day baseline, with region-level RLS in Power BI.
-
-> **Finding:** the headline growth of **+11.5%** was only **+5.9%** in comparable stores. New branches were flattering the total. **12%** of customers drive **28%** of sales.
-
-<br/>
-
 ## 🧠 How I Work
 
 * **A KPI is a definition before it is a number.** Two teams can report the same SLA and mean different things, so I agree on what counts, what is excluded, and the time window before writing any DAX.
@@ -94,13 +69,7 @@ A Medallion architecture in SQL Server over 18 months of data from 40 branches. 
 ![DuckDB](https://img.shields.io/badge/DUCKDB-145a32?style=for-the-badge&logo=duckdb&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-1e8449?style=for-the-badge&logo=python&logoColor=white)
 
-<br/>
 
-## 🌱 Currently Learning
-
-Database internals and query optimization (indexes, execution plans, statistics) · PySpark & Databricks
-
-<br/>
 
 ## 🏅 Certifications
 
