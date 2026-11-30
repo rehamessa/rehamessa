@@ -4,12 +4,6 @@
 
 <sub>I build the data behind the numbers teams trust — from the pipeline to the dashboard.</sub>
 
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=rehamessa&color=2ecc71&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/rehamessa?color=2ecc71&style=for-the-badge&label=FOLLOWERS)
-
-</div>
 
 <br/>
 
