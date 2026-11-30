@@ -35,30 +35,30 @@ I started on the reporting layer and kept moving down the stack, because most wr
 
 ![dbt](https://img.shields.io/badge/DBT-0b5345?style=for-the-badge&logo=dbt&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/SNOWFLAKE-145a32?style=for-the-badge&logo=snowflake&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/MICROSOFT%20FABRIC-1e8449?style=for-the-badge)
+![Microsoft Fabric](https://img.shields.io/badge/MICROSOFT%20FABRIC-1e8449?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/APACHE%20AIRFLOW-196f3d?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Dagster](https://img.shields.io/badge/DAGSTER-0e6251?style=for-the-badge)
+![Dagster](https://img.shields.io/badge/DAGSTER-0e6251?style=for-the-badge&logo=dagster&logoColor=white)
 ![Docker](https://img.shields.io/badge/DOCKER-117864?style=for-the-badge&logo=docker&logoColor=white)
-![SSIS](https://img.shields.io/badge/SSIS-0b5345?style=for-the-badge)
+![SSIS](https://img.shields.io/badge/SSIS-0b5345?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 **Data Quality & DevOps**
 
-![dbt tests](https://img.shields.io/badge/DBT%20TESTS-145a32?style=for-the-badge)
-![Soda](https://img.shields.io/badge/SODA%20DATA%20QUALITY-1e8449?style=for-the-badge)
+![dbt tests](https://img.shields.io/badge/DBT%20TESTS-145a32?style=for-the-badge&logo=dbt&logoColor=white)
+![Soda](https://img.shields.io/badge/SODA%20DATA%20QUALITY-1e8449?style=for-the-badge&logo=soda&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GITHUB%20ACTIONS-196f3d?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-0e6251?style=for-the-badge&logo=git&logoColor=white)
 
 **BI & Analytics**
 
-![Power BI](https://img.shields.io/badge/POWER%20BI-2ecc71?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-27ae60?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/POWER%20QUERY-1e8449?style=for-the-badge)
-![Excel](https://img.shields.io/badge/EXCEL%20%2F%20VBA-196f3d?style=for-the-badge)
-![SSRS](https://img.shields.io/badge/SSRS-0e6251?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/POWER%20BI-2ecc71?style=for-the-badge&logo=powerbi&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-27ae60?style=for-the-badge&logo=powerbi&logoColor=white)
+![Power Query](https://img.shields.io/badge/POWER%20QUERY-1e8449?style=for-the-badge&logo=powerbi&logoColor=white)
+![Excel](https://img.shields.io/badge/EXCEL%20%2F%20VBA-196f3d?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SSRS](https://img.shields.io/badge/SSRS-0e6251?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 **Databases & Languages**
 
-![SQL Server](https://img.shields.io/badge/SQL%20SERVER-0e6251?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL%20SERVER-0e6251?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-117864?style=for-the-badge&logo=postgresql&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DUCKDB-145a32?style=for-the-badge&logo=duckdb&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-1e8449?style=for-the-badge&logo=python&logoColor=white)
@@ -67,8 +67,8 @@ I started on the reporting layer and kept moving down the stack, because most wr
 
 ## 🏅 Certifications
 
-[![DP-700](https://img.shields.io/badge/DP--700-FABRIC%20DATA%20ENGINEER%20ASSOCIATE-0b5345?style=for-the-badge)](https://learn.microsoft.com/en-us/users/rehamessa-1088/credentials/bb49daa5a2c5bd85)
-[![PL-300](https://img.shields.io/badge/PL--300-POWER%20BI%20DATA%20ANALYST-1e8449?style=for-the-badge)](https://learn.microsoft.com/en-us/users/rehamessa-1088/credentials/9faeda937809e0cb)
+[![DP-700](https://img.shields.io/badge/DP--700-FABRIC%20DATA%20ENGINEER%20ASSOCIATE-0b5345?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/rehamessa-1088/credentials/bb49daa5a2c5bd85)
+[![PL-300](https://img.shields.io/badge/PL--300-POWER%20BI%20DATA%20ANALYST-1e8449?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/rehamessa-1088/credentials/9faeda937809e0cb)
 
 <br/>
 
@@ -76,7 +76,7 @@ I started on the reporting layer and kept moving down the stack, because most wr
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-2ecc71?style=for-the-badge)](https://www.linkedin.com/in/reham-essa-/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-2ecc71?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reham-essa-/)
 [![Email](https://img.shields.io/badge/EMAIL-27ae60?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rehamessa96@gmail.com)
 
 </div>
